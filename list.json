@@ -1,0 +1,122 @@
+{
+  "items": [
+    {
+      "id": "sac-marron",
+      "brand": "Pier One",
+      "shop": "Zalando",
+      "name": "Sac week-end",
+      "color": "Marron foncé",
+      "price": 23.99,
+      "oldPrice": 39.99,
+      "size": "Unique",
+      "url": "https://www.zalando.fr/pier-one-unisex-sac-week-end-dark-brown-pi954h079-o12.html",
+      "img": "img/sac-marron.jpg"
+    },
+    {
+      "id": "asos-henley-noir",
+      "brand": "ASOS Design",
+      "shop": "ASOS",
+      "name": "T-shirt henley moulant en maille côtelée",
+      "color": "Noir",
+      "price": 27.99,
+      "size": "M",
+      "url": "https://www.asos.com/fr/asos-design/asos-design-t-shirt-henley-moulant-a-manches-longues-en-maille-cotelee-noire/prd/209903848",
+      "img": "img/asos-henley-noir.jpg"
+    },
+    {
+      "id": "asos-creme",
+      "brand": "ASOS Design",
+      "shop": "ASOS",
+      "name": "T-shirt manches longues moulant en maille côtelée",
+      "color": "Crème",
+      "price": 17.99,
+      "size": "M",
+      "url": "https://www.asos.com/fr/asos-design/asos-design-t-shirt-a-manches-longues-coupe-moulante-en-maille-cotelee-creme/prd/211520371",
+      "img": "img/asos-creme.jpg"
+    },
+    {
+      "id": "asos-henley-blanc",
+      "brand": "ASOS Design",
+      "shop": "ASOS",
+      "name": "T-shirt henley moulant en maille côtelée",
+      "color": "Blanc",
+      "price": 27.99,
+      "size": "M",
+      "url": "https://www.asos.com/fr/asos-design/asos-design-t-shirt-henley-moulant-a-manches-longues-en-maille-cotelee-blanche/prd/209904282",
+      "img": "img/asos-henley-blanc.jpg"
+    },
+    {
+      "id": "balloon",
+      "brand": "Bershka",
+      "shop": "Bershka",
+      "name": "Pantalon balloon fit",
+      "color": "Noir",
+      "price": 35.99,
+      "size": "XL",
+      "url": "https://www.bershka.com/fr/pantalon-balloon-fit-c0p242077557.html?colorId=800",
+      "img": "img/balloon.jpg"
+    },
+    {
+      "id": "barrel",
+      "brand": "Bershka",
+      "shop": "Bershka",
+      "name": "Pantalon barrel à pinces avec ceinture",
+      "color": "Kaki",
+      "price": 24.99,
+      "oldPrice": 34.99,
+      "size": "44",
+      "note": "Taille max dispo : 44 (pas de 46 sur ce modèle). Promo jusqu'au 27/11.",
+      "url": "https://www.bershka.com/fr/pantalon-barrel-%C3%A0-pinces-avec-ceinture-c0p226926623.html?colorId=505",
+      "img": "img/barrel.jpg"
+    },
+    {
+      "id": "mocassin-noir",
+      "brand": "Pier One",
+      "shop": "Zalando",
+      "name": "Mocassins à pompons",
+      "color": "Noir",
+      "price": 13.99,
+      "oldPrice": 39.99,
+      "size": "45",
+      "note": "Le 46 est épuisé, et Zalando conseille de prendre une taille en dessous : 45.",
+      "url": "https://www.zalando.fr/pier-one-chaussons-black-pi912c0gc-q11.html",
+      "img": "img/mocassin-noir.jpg"
+    },
+    {
+      "id": "mocassin-marron",
+      "brand": "Pier One",
+      "shop": "Zalando",
+      "name": "Mocassins de ville",
+      "color": "Marron foncé",
+      "price": 19.39,
+      "oldPrice": 34.99,
+      "size": "46",
+      "url": "https://www.zalando.fr/pier-one-chaussons-dark-brown-pi912c0is-o11.html",
+      "img": "img/mocassin-marron.jpg"
+    },
+    {
+      "id": "nike-blanc",
+      "brand": "Nike Performance",
+      "shop": "Zalando",
+      "name": "T-shirt de compression manches longues",
+      "color": "Blanc / noir",
+      "price": 31.95,
+      "oldPrice": 39.95,
+      "size": "M",
+      "url": "https://www.zalando.fr/nike-performance-m-np-df-ls-t-shirt-a-manches-longues-whiteblack-n1242i04c-a11.html",
+      "img": "img/nike-blanc.jpg"
+    },
+    {
+      "id": "nike-noir",
+      "brand": "Nike Performance",
+      "shop": "Zalando",
+      "name": "T-shirt de compression manches longues",
+      "color": "Noir / blanc",
+      "price": 23.95,
+      "oldPrice": 39.95,
+      "size": "M",
+      "url": "https://www.zalando.fr/nike-performance-m-np-df-ls-t-shirt-a-manches-longues-blackwhite-n1242i04c-q11.html",
+      "img": "img/nike-noir.jpg"
+    }
+  ]
+}
