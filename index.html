@@ -1,3 +1,8 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#03050c">
 <title>Liste de Noël de Lucas</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -102,14 +107,6 @@ body.locked .wrap { opacity: 0; }
 .title .ital { display: block; font: italic 400 clamp(44px, 8vw, 116px)/1 var(--f-serif); color: var(--royal-2); margin-left: .08em; }
 .title .sig { position: absolute; right: 2%; bottom: -6%; font: 400 clamp(54px, 9vw, 128px)/1 var(--f-script); color: var(--blanc); transform: rotate(-8deg);
   text-shadow: 0 0 24px rgba(45, 75, 234, .9); }
-.meta { display: flex; flex-wrap: wrap; gap: 18px 40px; align-items: end; justify-content: space-between; border-top: 1px solid var(--ter); padding-top: 20px; }
-.stats { display: flex; flex-wrap: wrap; gap: 14px 44px; }
-.stat b { display: block; font: 800 clamp(30px, 4vw, 46px)/1 var(--f-display); font-stretch: 112%; font-variant-numeric: tabular-nums; }
-.sizes { display: flex; gap: 8px; flex-wrap: wrap; }
-.tag { display: inline-flex; align-items: center; gap: 8px; font: 500 11px/1 var(--f-mono); letter-spacing: .14em; text-transform: uppercase;
-  padding: 8px 10px; border: 1px solid var(--ter); color: var(--gris); background: rgba(7, 12, 28, .6); }
-.tag em { font-style: normal; color: #fff; background: var(--royal); padding: 3px 6px; margin: -3px 0; }
-.manifesto { max-width: 60ch; margin: 0; font: italic 400 clamp(19px, 2vw, 23px)/1.5 var(--f-serif); color: var(--blanc); opacity: .88; }
 
 /* ---------- Bandeau ---------- */
 .marquee { width: 100vw; margin-left: calc(50% - 50vw); overflow: hidden; background: var(--royal); color: #fff; transform: rotate(-1.2deg);
@@ -134,7 +131,7 @@ body.locked .wrap { opacity: 0; }
 /* ---------- Vitrines ---------- */
 .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; perspective: 1400px; }
 .item { position: relative; background: rgba(7, 12, 28, .9); border: 1px solid var(--ter); display: grid; grid-template-rows: auto 1fr; min-width: 0;
-  transition: border-color .4s, box-shadow .4s, transform .5s cubic-bezier(.2, .8, .2, 1); backdrop-filter: blur(6px); }
+  transition: border-color .4s, box-shadow .4s, transform .5s cubic-bezier(.2, .8, .2, 1); }
 .item::before { content: ""; position: absolute; inset: 0; z-index: 3; pointer-events: none; opacity: 0; transition: opacity .4s; mix-blend-mode: screen;
   background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), rgba(45, 75, 234, .38), rgba(157, 176, 255, .08) 40%, transparent 65%); }
 .item:hover::before { opacity: 1; }
@@ -148,8 +145,6 @@ body.locked .wrap { opacity: 0; }
 .rank { position: absolute; left: 10px; bottom: -4px; z-index: 2; pointer-events: none; font: 800 clamp(84px, 9vw, 120px)/.8 var(--f-display); font-stretch: 125%;
   color: rgba(3, 5, 12, .62); -webkit-text-stroke: 1.5px var(--blanc); font-variant-numeric: tabular-nums; }
 .item:nth-child(2) .rank, .item:nth-child(3) .rank { -webkit-text-stroke-color: var(--royal-2); }
-.inv { position: absolute; top: 10px; left: 10px; z-index: 2; font: 500 10px/1 var(--f-mono); letter-spacing: .14em; text-transform: uppercase;
-  color: var(--blanc); background: rgba(3, 5, 12, .74); padding: 6px 8px; }
 .cartel { padding: 18px 18px 20px; display: grid; gap: 12px; align-content: start; min-width: 0; }
 .ct-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; }
 .brand { font: 500 11px/1 var(--f-mono); letter-spacing: .2em; text-transform: uppercase; color: var(--royal-2); }
@@ -160,7 +155,6 @@ dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 6px 14px; b
 dt { font: 400 10px/1.6 var(--f-mono); letter-spacing: .16em; text-transform: uppercase; color: var(--gris); }
 dd { margin: 0; font: 500 13px/1.45 var(--f-ui); color: var(--blanc); }
 dd.size { color: #fff; } dd.size span { background: var(--royal); padding: 1px 7px; }
-.note { margin: 0; font: 400 12px/1.5 var(--f-ui); color: var(--gris); border-left: 1px solid var(--royal); padding-left: 10px; }
 .row { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
 .go { font: 500 11px/1 var(--f-mono); letter-spacing: .2em; text-transform: uppercase; color: var(--blanc); text-decoration: none;
   border-bottom: 1px solid var(--royal); padding-bottom: 4px; }
@@ -177,8 +171,6 @@ dd.size { color: #fff; } dd.size span { background: var(--royal); padding: 1px 7
 .item:first-child .cartel { padding: clamp(24px, 4vw, 56px); align-content: center; gap: 20px; }
 .item:first-child .name { font: 800 clamp(34px, 4.6vw, 62px)/.95 var(--f-display); font-stretch: 118%; text-transform: uppercase; }
 .item:first-child .price { font-size: clamp(40px, 5vw, 60px); }
-.chef { display: none; font: 400 clamp(40px, 5vw, 64px)/1 var(--f-script); color: var(--blanc); transform: rotate(-4deg); transform-origin: left; text-shadow: 0 0 20px rgba(45, 75, 234, .9); }
-.item:first-child .chef { display: block; }
 
 /* Mode classement */
 .edit { display: none; align-items: center; gap: 6px; }
@@ -200,10 +192,30 @@ footer button { background: none; border: none; padding: 0; cursor: pointer; col
   .item:first-child .shot { min-height: 0; aspect-ratio: 4 / 5; }
 }
 @media (max-width: 560px) {
-  body { font-size: 17px; }
-  .grid { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .hero { padding-block: 40px 24px; gap: 18px; }
   .title .sig { bottom: -14%; }
-  .marquee span { font-size: 12px; }
+  .marquee { margin-block: 6px 30px; }
+  .marquee span { font-size: 12px; padding: 10px 0; }
+  .bar { padding-block: 4px 14px; margin-bottom: 16px; }
+  .grid { gap: 10px; }
+  .item:first-child .shot { aspect-ratio: 1 / 1; }
+  .item:first-child .cartel { padding: 18px; gap: 12px; }
+  .item:first-child .rank { font-size: 120px; }
+  .rank { font-size: 56px; left: 6px; -webkit-text-stroke-width: 1px; }
+  .cartel { padding: 10px 10px 12px; gap: 8px; }
+  .price { font-size: 19px; }
+  .price s { display: block; margin: 4px 0 0; font-size: 10px; }
+  .name { font-size: 15px; }
+  .brand { font-size: 9px; letter-spacing: .14em; }
+  dl { gap: 4px 8px; padding-top: 8px; }
+  dd { font-size: 12px; }
+}
+/* téléphone : on coupe les effets qui repeignent l'écran à chaque image */
+@media (hover: none), (max-width: 700px) {
+  body::after { display: none; }
+  #snd { backdrop-filter: none; }
+  .item:first-child { animation: none; }
+  .title .big { animation: none; }
 }
 @media (prefers-reduced-motion: reduce) {
   .shot img, .shot::after, .item { transition: none; }
@@ -218,9 +230,9 @@ footer button { background: none; border: none; padding: 0; cursor: pointer; col
   <canvas id="stage"></canvas>
   <div id="flash"></div>
   <div id="motto">Born to be seen</div>
-  <div class="i-top mono"><span>ICON SOCIETY — Archive privée</span><span id="loadline">Chargement <span id="loadpct">000</span> %</span></div>
+  <div class="i-top mono"><span id="loadline"><span id="loadpct">000</span> %</span></div>
   <div id="prompt">Touche la vitrine</div>
-  <div class="i-bot mono"><span>Noël 2026 · Paris</span><button id="skip" type="button">Passer</button></div>
+  <div class="i-bot mono"><span></span><button id="skip" type="button">Passer</button></div>
 </div>
 
 <button id="snd" type="button" aria-pressed="false"><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span id="sndLabel">Son coupé</span></button>
@@ -229,20 +241,9 @@ footer button { background: none; border: none; padding: 0; cursor: pointer; col
   <header class="hero">
     <div class="eyebrow mono">
       <svg class="star" viewBox="-10 -10 20 20" aria-hidden="true"><path d="M0-10C.6-3 3-.6 6 0 3 .6.6 3 0 10-.6 3-3 .6-6 0-3-.6-.6-3 0-10Z" fill="#9db0ff"/></svg>
-      <span>ICON SOCIETY</span><span>Archive privée · Noël 2026</span><b id="countdown">—</b>
+      <b id="countdown">—</b>
     </div>
     <h1 class="title" aria-label="La liste de Noël de Lucas"><span class="big" data-scramble>La liste</span><span class="ital">de Noël</span><span class="sig">Lucas</span></h1>
-    <p class="manifesto">Dix pièces, rangées par ordre d'envie. La première est celle qui me ferait le plus plaisir. Les tailles sont déjà vérifiées, il n'y a plus qu'à choisir.</p>
-    <div class="meta">
-      <div class="stats">
-        <div class="stat"><b id="count">—</b><span class="mono">Pièces</span></div>
-      </div>
-      <div class="sizes" aria-label="Mes tailles">
-        <span class="tag">Pointure <em>46 max</em></span>
-        <span class="tag">Pantalon <em>XL / 46</em></span>
-        <span class="tag">Hauts <em>M</em></span>
-      </div>
-    </div>
   </header>
 
   <div class="marquee" aria-hidden="true"><div>
@@ -262,8 +263,6 @@ footer button { background: none; border: none; padding: 0; cursor: pointer; col
   <main class="grid" id="grid"><p class="empty">Ouverture des vitrines…</p></main>
 
   <footer class="mono">
-    <span>Prix relevés le 27/11/2026, ils peuvent bouger d'ici Noël.</span>
-    <span>Paris <span id="clock">--:--</span></span>
     <button type="button" id="replay">Revoir l'ouverture</button>
   </footer>
 </div>
@@ -414,9 +413,6 @@ const SND = (() => {
     cd.textContent = `J−${d} · ${pad(h)}:${pad(m)}:${pad(s % 60)}`;
   }
   countdown(); setInterval(countdown, 1000);
-  const clock = document.getElementById("clock");
-  const tick = () => { clock.textContent = new Date().toLocaleTimeString("fr-FR", { timeZone: "Europe/Paris", hour: "2-digit", minute: "2-digit" }); };
-  tick(); setInterval(tick, 15000);
 
   function render(animate) {
     const first = new Map();
@@ -427,25 +423,21 @@ const SND = (() => {
       return `
       <article class="item" data-id="${esc(it.id)}" data-rank="${i}">
         <div class="shot">
-          <span class="inv">Inv. IS·N26·${esc(String(it.id).toUpperCase())}</span>
           <img src="${esc(it.img)}" alt="${esc(it.name)}, ${esc(it.color)}" loading="${i < 3 ? "eager" : "lazy"}">
           <span class="rank">${pad(i + 1)}</span>
         </div>
         <div class="cartel">
-          <span class="chef">pièce maîtresse</span>
           <div class="ct-head">
             <span class="brand">${esc(it.brand)}</span>
             <span class="price">${eur(it.price)}${it.oldPrice ? `<s>${eur(it.oldPrice)}</s>` : ""}</span>
           </div>
           <h3 class="name">${esc(it.name)}</h3>
           <dl>
-            <dt>Coloris</dt><dd>${esc(it.color)}</dd>
+            <dt>Couleur</dt><dd>${esc(it.color)}</dd>
             <dt>Taille</dt><dd class="size"><span>${esc(it.size)}</span></dd>
-            <dt>Chez</dt><dd>${esc(it.shop)}</dd>
           </dl>
-          ${it.note ? `<p class="note">${esc(it.note)}</p>` : ""}
           <div class="row">
-            <a class="go" href="${esc(safeUrl(it.url))}" target="_blank" rel="noopener">Voir la pièce ↗</a>
+            <a class="go" href="${esc(safeUrl(it.url))}" target="_blank" rel="noopener">${esc(it.shop)} ↗</a>
             <div class="edit">
               <button class="arrow" type="button" data-move="-1" aria-label="Monter" ${i === 0 ? "disabled" : ""}>↑</button>
               <button class="arrow" type="button" data-move="1" aria-label="Descendre" ${i === n - 1 ? "disabled" : ""}>↓</button>
@@ -456,7 +448,6 @@ const SND = (() => {
         </div>
       </article>`;
     }).join("");
-    document.getElementById("count").textContent = n;
     firstRender = false;
     wireCards();
 
@@ -490,7 +481,7 @@ const SND = (() => {
   // apparition au scroll (les cartes restent visibles même sans animation)
   const io = "IntersectionObserver" in window && !REDUCED ? new IntersectionObserver(es => es.forEach(e => {
     if (!e.isIntersecting || e.target.dataset.seen) return; e.target.dataset.seen = "1"; io.unobserve(e.target);
-    e.target.animate([{ transform: "translateY(46px) scale(.96)", filter: "brightness(1.8)" }, { transform: "none", filter: "none" }],
+    e.target.animate([{ transform: "translateY(40px)", opacity: 0 }, { transform: "none", opacity: 1 }],
       { duration: 900, easing: "cubic-bezier(.2,.8,.2,1)", delay: (Number(e.target.dataset.rank) % 3) * 80, fill: "backwards" });
   }), { rootMargin: "0px 0px -8% 0px" }) : null;
   function observeCards() { if (io) grid.querySelectorAll(".item:not([data-seen])").forEach(el => io.observe(el)); }
@@ -581,11 +572,13 @@ const SND = (() => {
   // poussière bleue + neige
   const cv = document.getElementById("dust"), ctx = cv.getContext("2d");
   if (!REDUCED) {
-    let W, H, fl = [];
+    let W = 0, H, fl = [];
     const resize = () => {
-      const dpr = Math.min(devicePixelRatio || 1, 2);
+      // la barre d'adresse du téléphone change la hauteur à chaque défilement : on ne reconstruit que si la largeur change
+      if (cv.clientWidth === W) return;
+      const small = innerWidth < 700, dpr = small ? 1 : Math.min(devicePixelRatio || 1, 2);
       W = cv.clientWidth; H = cv.clientHeight; cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      fl = Array.from({ length: Math.round(W * H / 12000) }, () => ({
+      fl = Array.from({ length: Math.round(W * H / (small ? 20000 : 12000)) }, () => ({
         x: Math.random() * W, y: Math.random() * H, r: Math.random() * 1.7 + .3, s: Math.random() * .45 + .12,
         d: Math.random() * 6.28, blue: Math.random() < .4, a: Math.random() * .5 + .25
       }));
@@ -634,7 +627,8 @@ const SND = (() => {
     const T = THREE;
     const canvas = document.getElementById("stage");
     const renderer = new T.WebGLRenderer({ canvas, antialias: true, powerPreference: "high-performance" });
-    let dprCap = 1.75;
+    const SMALL = innerWidth < 700;
+    let dprCap = SMALL ? 1.25 : 1.75, frameN = 0;
     renderer.setPixelRatio(Math.min(devicePixelRatio || 1, dprCap));
     renderer.outputEncoding = T.sRGBEncoding;
     renderer.toneMapping = T.ACESFilmicToneMapping;
@@ -865,7 +859,7 @@ const SND = (() => {
         m.position.copy(phase === "bg" ? c : far); logo.add(m); parts.push(m);
       });
       parts.sort((a, b) => a.userData.home.x - b.userData.home.x);
-      pctEl.textContent = "100"; setTimeout(() => { loadLine.textContent = "Vitrine n° 01 — scellée"; }, 300);
+      pctEl.textContent = "100"; setTimeout(() => { loadLine.textContent = ""; }, 300);
       if (phase === "load") setPhase("assemble");
     }, ev => { if (ev.total) pctEl.textContent = String(Math.round(ev.loaded / ev.total * 100)).padStart(3, "0"); },
     () => { clearTimeout(failTimer); toBackground(); });
@@ -878,6 +872,8 @@ const SND = (() => {
 
     function loop() {
       requestAnimationFrame(loop);
+      // téléphone : le fond tourne à 30 i/s pour garder le défilement fluide
+      if (phase === "bg" && SMALL && (frameN++ & 1)) return;
       const dt = Math.min(clock.getDelta(), 1 / 20), now = clock.elapsedTime, pt = now - t0;
       let camZ = baseZ, bloomS = .75, camX = 0, camY = .12;
 
